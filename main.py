@@ -32,3 +32,8 @@ def draw_spiral_shell():
 
 draw_spiral_shell()
 wn.mainloop()
+
+l={1,2,3,1,2}
+l.append((8))
+print(l)
+print(type(l))

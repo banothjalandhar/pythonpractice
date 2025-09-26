@@ -1,8 +1,6 @@
 import turtle
-import colorsys
 
 # Screen setup
-wn = turtle.Screen()
 wn.bgcolor("black")
 wn.title("Spiral Shell Pattern")
 
